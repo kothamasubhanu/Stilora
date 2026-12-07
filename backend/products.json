@@ -1,0 +1,1666 @@
+[
+ {
+  "id": 1,
+  "name": "The Everyday Blazer",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Blazers",
+  "price": 5200,
+  "color": "Beige",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Everyday"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1673384389458-08c7e13b65c4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHRoZSUyMGV2ZXJ5JTIwZGF5JTIwYmxhemVyfGVufDB8fDB8fHww",
+  "description": "A tailored layer for polished everyday outfits.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 2,
+  "name": "The City Shoulder Bag",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Shoulder Bags",
+  "price": 4640,
+  "color": "Black",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Evening"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1664187284276-2f3254cdc7dc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDExfHx8ZW58MHx8fHx8",
+  "description": "A structured bag for day-to-night styling.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 3,
+  "name": "Golden Sculpted Hoops",
+  "department": "Women",
+  "category": "Jewellery",
+  "subcategory": "Earrings",
+  "price": 1920,
+  "color": "Gold",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Evening",
+   "Minimal"
+  ],
+  "occasions": [
+   "Everyday",
+   "Party"
+  ],
+  "image": "https://images.unsplash.com/photo-1708220040824-b273dd0a17cc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8R29sZGVuJTIwU2N1bHB0ZWQlMjBIb29wc3xlbnwwfHwwfHx8MA%3D%3D",
+  "description": "Sculptural gold-tone hoops for a finishing touch.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 4,
+  "name": "Classic Cat-Eye Frames",
+  "department": "Women",
+  "category": "Eyewear",
+  "subcategory": "Sunglasses",
+  "price": 2240,
+  "color": "Black",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Everyday",
+   "Office Wear"
+  ],
+  "occasions": [
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3VuZ2xhc3N8ZW58MHx8MHx8fDA%3D",
+  "description": "Classic frames that work with almost any look.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 5,
+  "name": "Pointed Evening Heels",
+  "department": "Women",
+  "category": "Footwear",
+  "subcategory": "Heels",
+  "price": 3840,
+  "color": "Black",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "styles": [
+   "Evening",
+   "Classy"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party"
+  ],
+  "image": "https://images.unsplash.com/photo-1770576568723-c557b096394b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHBvaW50ZWQlMjBoZWVsc3xlbnwwfHwwfHx8MA%3D%3D",
+  "description": "A pointed silhouette for dressier occasions.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 6,
+  "name": "The Soft Knit",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Knitwear",
+  "price": 3520,
+  "color": "Cream",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Casual",
+   "Minimal",
+   "Everyday"
+  ],
+  "occasions": [
+   "Everyday",
+   "Weekend"
+  ],
+  "image": "https://images.unsplash.com/photo-1714207427861-9b411beca97e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8dGhlJTIwc29mdCUyMGtuaXQlMjB3ZWFyJTIwdG9wcyUyMGZvciUyMHdvbWVufGVufDB8fDB8fHww",
+  "description": "A soft knit for effortless everyday layering.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 7,
+  "name": "Everyday Sneakers",
+  "department": "Men",
+  "category": "Footwear",
+  "subcategory": "Sneakers",
+  "price": 4160,
+  "color": "White",
+  "sizes": [
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "styles": [
+   "Casual",
+   "Streetwear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Everyday",
+   "Weekend"
+  ],
+  "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
+  "description": "Clean sneakers for everyday outfits.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 8,
+  "name": "The Tailored Shirt",
+  "department": "Men",
+  "category": "Clothing",
+  "subcategory": "Shirts",
+  "price": 3040,
+  "color": "White",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "styles": [
+   "Office Wear",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=80",
+  "description": "A versatile shirt for formal and smart-casual looks.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 9,
+  "name": "The Weekend Overshirt",
+  "department": "Men",
+  "category": "Clothing",
+  "subcategory": "Overshirts",
+  "price": 3680,
+  "color": "Brown",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "styles": [
+   "Casual",
+   "Streetwear"
+  ],
+  "occasions": [
+   "Weekend",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=600&q=80",
+  "description": "An easy layer for relaxed weekend styling.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 10,
+  "name": "Minimalist Watch",
+  "department": "Men",
+  "category": "Accessories",
+  "subcategory": "Watches",
+  "price": 5760,
+  "color": "Black",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=600&q=80",
+  "description": "A clean finishing detail for a considered look.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 11,
+  "name": "Satin Evening Dress",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Dresses",
+  "price": 6240,
+  "color": "Burgundy",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "styles": [
+   "Evening",
+   "Classy",
+   "Party Wear"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party"
+  ],
+  "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=600&q=80",
+  "description": "A fluid satin-inspired evening silhouette.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 12,
+  "name": "Wide-Leg Tailored Trousers",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Trousers",
+  "price": 4320,
+  "color": "Black",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Office Wear",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Everyday"
+  ],
+  "image": "https://images.unsplash.com/photo-1741605037041-acc44c229698?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fFdpZGUtTGVnJTIwVGFpbG9yZWQlMjBUcm91c2Vyc3xlbnwwfHwwfHx8MA%3D%3D",
+  "description": "Tailored trousers for polished everyday styling.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 13,
+  "name": "Everyday White Tee",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "T-Shirts",
+  "price": 1760,
+  "color": "White",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Casual",
+   "Minimal",
+   "Everyday"
+  ],
+  "occasions": [
+   "Weekend",
+   "Everyday"
+  ],
+  "image": "https://images.unsplash.com/photo-1777901513124-aba5eb12110d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGV2ZXJ5JTIwZGF5JTIwd2hpdGUlMjB0ZWV8ZW58MHx8MHx8fDA%3D",
+  "description": "A versatile essential for effortless layering.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 14,
+  "name": "Soft Knit Cardigan",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Knitwear",
+  "price": 3920,
+  "color": "Cream",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "styles": [
+   "Casual",
+   "Minimal",
+   "Classy"
+  ],
+  "occasions": [
+   "Everyday",
+   "Weekend"
+  ],
+  "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=600&q=80",
+  "description": "A soft layer for relaxed, refined outfits.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 15,
+  "name": "Pleated Midi Skirt",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Skirts",
+  "price": 3680,
+  "color": "Beige",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Romantic"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1583496661160-fb5886a13d24?auto=format&fit=crop&w=600&q=80",
+  "description": "A flowing skirt for elegant day-to-evening looks.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 16,
+  "name": "Quilted Shoulder Bag",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Shoulder Bags",
+  "price": 4960,
+  "color": "Burgundy",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Evening"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party"
+  ],
+  "image": "https://images.unsplash.com/photo-1588122698107-836d3c39704c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDZ8fFF1aWx0ZWQlMjBTaG91bGRlciUyMEJhZyUyMGZvciUyMHdvbWVufGVufDB8fDB8fHww",
+  "description": "A statement bag for evening and occasion styling.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 17,
+  "name": "Minimal Leather Tote",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Tote Bags",
+  "price": 2440,
+  "color": "Tan",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Office Wear",
+   "Minimal",
+   "Classy"
+  ],
+  "occasions": [
+   "Work",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1732963574895-f4b6af2dec06?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDM1fHx8ZW58MHx8fHx8",
+  "description": "A spacious everyday tote with a clean silhouette.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 18,
+  "name": "Strappy Occasion Heels",
+  "department": "Women",
+  "category": "Footwear",
+  "subcategory": "Heels",
+  "price": 4480,
+  "color": "Gold",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "styles": [
+   "Evening",
+   "Classy",
+   "Party Wear"
+  ],
+  "occasions": [
+   "Party",
+   "Wedding"
+  ],
+  "image": "https://images.unsplash.com/photo-1678924722426-d10bb7f61526?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8U3RyYXBweSUyME9jY2FzaW9uJTIwSGVlbHN8ZW58MHx8MHx8fDA%3D",
+  "description": "Elegant heels for special occasions.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 19,
+  "name": "Classic White Sneakers",
+  "department": "Women",
+  "category": "Footwear",
+  "subcategory": "Sneakers",
+  "price": 3600,
+  "color": "White",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "styles": [
+   "Casual",
+   "Minimal",
+   "Everyday"
+  ],
+  "occasions": [
+   "Weekend",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1615109255406-2a4354fc6b3e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNsYXNzaWMlMjB3aGl0ZSUyMHNuZWFrZXJzJTIwZm9yJTIwd29tZW58ZW58MHx8MHx8fDA%3D",
+  "description": "Easy-to-style sneakers for everyday wear.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 20,
+  "name": "Pearl Drop Earrings",
+  "department": "Women",
+  "category": "Jewellery",
+  "subcategory": "Earrings",
+  "price": 2560,
+  "color": "Pearl",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Evening",
+   "Romantic"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party"
+  ],
+  "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80",
+  "description": "Pearl-inspired drops for a refined finishing touch.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 21,
+  "name": "Layered Gold Necklace",
+  "department": "Women",
+  "category": "Jewellery",
+  "subcategory": "Necklaces",
+  "price": 2800,
+  "color": "Gold",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Minimal",
+   "Everyday"
+  ],
+  "occasions": [
+   "Everyday",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=600&q=80",
+  "description": "Layered chains for a delicate, modern look.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 22,
+  "name": "Men's Oxford Shirt",
+  "department": "Men",
+  "category": "Clothing",
+  "subcategory": "Shirts",
+  "price": 3360,
+  "color": "Blue",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "styles": [
+   "Office Wear",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=600&q=80",
+  "description": "A versatile shirt for smart and formal outfits.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 23,
+  "name": "Relaxed Fit T-Shirt",
+  "department": "Men",
+  "category": "Clothing",
+  "subcategory": "T-Shirts",
+  "price": 2000,
+  "color": "Black",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "styles": [
+   "Casual",
+   "Streetwear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Weekend",
+   "Everyday"
+  ],
+  "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80",
+  "description": "A relaxed essential for everyday outfits.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 24,
+  "name": "Slim Tailored Trousers",
+  "department": "Men",
+  "category": "Clothing",
+  "subcategory": "Trousers",
+  "price": 3840,
+  "color": "Charcoal",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "styles": [
+   "Office Wear",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=600&q=80",
+  "description": "Smart trousers for polished daily dressing.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 25,
+  "name": "Casual Denim Jacket",
+  "department": "Men",
+  "category": "Clothing",
+  "subcategory": "Jackets",
+  "price": 4720,
+  "color": "Blue",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Casual",
+   "Streetwear"
+  ],
+  "occasions": [
+   "Weekend",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=600&q=80",
+  "description": "An easy layer for casual everyday looks.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 26,
+  "name": "Minimal Leather Sneakers",
+  "department": "Men",
+  "category": "Footwear",
+  "subcategory": "Sneakers",
+  "price": 5120,
+  "color": "White",
+  "sizes": [
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "styles": [
+   "Casual",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=600&q=80",
+  "description": "Minimal sneakers for smart-casual outfits.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 27,
+  "name": "Classic Formal Shoes",
+  "department": "Men",
+  "category": "Footwear",
+  "subcategory": "Formal Shoes",
+  "price": 5920,
+  "color": "Black",
+  "sizes": [
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "styles": [
+   "Office Wear",
+   "Classy"
+  ],
+  "occasions": [
+   "Work",
+   "Wedding"
+  ],
+  "image": "https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=600&q=80",
+  "description": "A polished shoe for formal occasions.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 28,
+  "name": "Minimal Leather Wallet",
+  "department": "Men",
+  "category": "Accessories",
+  "subcategory": "Wallets",
+  "price": 2320,
+  "color": "Brown",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Everyday",
+   "Work"
+  ],
+  "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80",
+  "description": "A compact everyday accessory.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 29,
+  "name": "Classic Metal Watch",
+  "department": "Men",
+  "category": "Accessories",
+  "subcategory": "Watches",
+  "price": 6800,
+  "color": "Silver",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=600&q=80",
+  "description": "A timeless accessory for everyday and formal looks.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 30,
+  "name": "Classic Black Sunglasses",
+  "department": "Men",
+  "category": "Eyewear",
+  "subcategory": "Sunglasses",
+  "price": 2720,
+  "color": "Black",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Casual",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80",
+  "description": "A versatile frame for everyday styling.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 31,
+  "name": "The Signature Tote",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Tote Bags",
+  "price": 3999,
+  "color": "Burgundy",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=600&q=80",
+  "description": "A structured tote for polished everyday styling.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 32,
+  "name": "The Ivory Everyday Tote",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Tote Bags",
+  "price": 2499,
+  "color": "Ivory",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Casual",
+   "Minimal"
+  ],
+  "occasions": [
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=600&q=80",
+  "description": "A roomy neutral tote designed to complement a capsule wardrobe.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 33,
+  "name": "The Chocolate Carryall",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Tote Bags",
+  "price": 3299,
+  "color": "Chocolate Brown",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1670984076180-22a6c8f27f2b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8VGhlJTIwQ2hvY29sYXRlJTIwQ2FycnlhbGwlMjBiYWclMjBmb3IlMjB3b21lbnxlbnwwfHwwfHx8MA%3D%3D",
+  "description": "A versatile brown carryall with an understated finish.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 34,
+  "name": "The Burgundy Satin Gown",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Dresses",
+  "price": 8499,
+  "color": "Burgundy",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Evening",
+   "Classy",
+   "Party Wear"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party",
+   "Wedding"
+  ],
+  "image": "https://images.unsplash.com/photo-1765870972439-d9258966cdce?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fFRoZSUyMEJ1cmd1bmR5JTIwU2F0aW4lMjBHb3dufGVufDB8fDB8fHww",
+  "description": "An elegant evening silhouette for special occasions.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 35,
+  "name": "The Sculpted Cream Blazer",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Blazers",
+  "price": 6999,
+  "color": "Cream",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Office Wear",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1675593360551-297f15233514?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHRoZSUyMGV2ZXJ5JTIwZGF5JTIwYmxhemVyfGVufDB8fDB8fHww",
+  "description": "A refined tailored layer for modern workwear.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 36,
+  "name": "The Signature Evening Clutch",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Clutches",
+  "price": 4299,
+  "color": "Gold",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Evening",
+   "Classy",
+   "Party Wear"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party",
+   "Wedding"
+  ],
+  "image": "https://images.unsplash.com/photo-1620999586298-cb742bdb7e40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFRoZSUyMFNpZ25hdHVyZSUyMEV2ZW5pbmclMjBDbHV0Y2glMjBCYWclMjBmb3IlMjB3b21lbnxlbnwwfHwwfHx8MA%3D%3D",
+  "description": "A polished occasion bag to finish an evening look.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 37,
+  "name": "The Everyday Structured Tote",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Tote Bags",
+  "price": 4999,
+  "color": "Tan",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=85",
+  "description": "A structured carryall for everyday essentials.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 38,
+  "name": "The Pearl Statement Earrings",
+  "department": "Women",
+  "category": "Jewellery",
+  "subcategory": "Earrings",
+  "price": 1899,
+  "color": "Pearl",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Evening",
+   "Romantic"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party",
+   "Wedding"
+  ],
+  "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=85",
+  "description": "Pearl-inspired statement earrings with a timeless feel.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 39,
+  "name": "The Gold Layered Necklace",
+  "department": "Women",
+  "category": "Jewellery",
+  "subcategory": "Necklaces",
+  "price": 2199,
+  "color": "Gold",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Minimal",
+   "Everyday"
+  ],
+  "occasions": [
+   "Everyday",
+   "Dinner"
+  ],
+  "image": "https://media.istockphoto.com/id/2270719713/photo/woman-with-pink-rose-and-necklace-on-brown-background-closeup.jpg?s=612x612&w=0&k=20&c=hQrM-pp_Zf7O9VESjF_IlkHtLs_N5r_n5VJXVIATdVQ=",
+  "description": "Delicate layered chains for a considered finishing touch.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 40,
+  "name": "The Burgundy Evening Heels",
+  "department": "Women",
+  "category": "Footwear",
+  "subcategory": "Heels",
+  "price": 5499,
+  "color": "Burgundy",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "styles": [
+   "Evening",
+   "Classy",
+   "Party Wear"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party",
+   "Wedding"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1738862176120-7767fce1244f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8VGhlJTIwQnVyZ3VuZHklMjBFdmVuaW5nJTIwSGVlbHN8ZW58MHx8MHx8fDA%3D",
+  "description": "Elegant heels for evening dressing and celebrations.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 41,
+  "name": "The Modern Cat-Eye Sunglasses",
+  "department": "Women",
+  "category": "Eyewear",
+  "subcategory": "Sunglasses",
+  "price": 2799,
+  "color": "Black",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Minimal",
+   "Everyday"
+  ],
+  "occasions": [
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1699729291201-cd2a565a25dc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE5fHx8ZW58MHx8fHx8",
+  "description": "A classic frame for a confident finishing touch.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 42,
+  "name": "The Linen Co-ord Shirt",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Shirts",
+  "price": 2899,
+  "color": "White",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Casual",
+   "Minimal",
+   "Office Wear"
+  ],
+  "occasions": [
+   "Everyday",
+   "Work",
+   "Weekend"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1694618623886-a6b4b8794c5a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI0fHx8ZW58MHx8fHx8",
+  "description": "A breathable linen shirt that pairs easily with trousers or skirts.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 43,
+  "name": "The Wrap Midi Dress",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Dresses",
+  "price": 5499,
+  "color": "Emerald",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Classy",
+   "Evening",
+   "Party Wear"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party"
+  ],
+  "image": "https://media.istockphoto.com/id/1692272305/photo/fashion-portrait-of-beautiful-female-model-wearing-elegant-lavender-color-silk-dress-under.jpg?s=612x612&w=0&k=20&c=n1J2ftGBvgAqgOQNUfVIDbiHRlVS84VfEn60RLkI-xQ=",
+  "description": "A flattering wrap silhouette that moves beautifully from day to night.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 44,
+  "name": "High-Rise Straight Jeans",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Jeans",
+  "price": 3499,
+  "color": "Indigo",
+  "sizes": [
+   "26",
+   "28",
+   "30",
+   "32",
+   "34"
+  ],
+  "styles": [
+   "Casual",
+   "Streetwear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Everyday",
+   "Weekend"
+  ],
+  "image": "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8SGlnaC1SaXNlJTIwU3RyYWlnaHQlMjBKZWFuc3xlbnwwfHwwfHx8MA%3D%3D",
+  "description": "A classic high-rise straight leg that works with almost every top.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 45,
+  "name": "The Ribbed Knit Top",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Tops",
+  "price": 2199,
+  "color": "Oatmeal",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "styles": [
+   "Casual",
+   "Minimal",
+   "Classy"
+  ],
+  "occasions": [
+   "Everyday",
+   "Weekend"
+  ],
+  "image": "https://images.unsplash.com/photo-1542595608-735a52535022?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDU4fHx8ZW58MHx8fHx8",
+  "description": "A soft ribbed top that layers well under blazers and cardigans.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 46,
+  "name": "The Longline Trench Coat",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Coats",
+  "price": 9499,
+  "color": "Camel",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Travel",
+   "Everyday"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1740409496384-07281358a2a1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fFRoZSUyMExvbmdsaW5lJTIwVHJlbmNoJTIwQ29hdHxlbnwwfHwwfHx8MA%3D%3D",
+  "description": "A timeless trench with a clean line and a belted waist.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 47,
+  "name": "The Satin Slip Skirt",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Skirts",
+  "price": 3199,
+  "color": "Champagne",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "styles": [
+   "Evening",
+   "Classy",
+   "Party Wear"
+  ],
+  "occasions": [
+   "Dinner",
+   "Party"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1661642095244-1d50da45fae7?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1pbi1zYW1lLXNlcmllc3w0fHx8ZW58MHx8fHx8",
+  "description": "A fluid satin skirt that dresses up with heels or down with a tee.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 48,
+  "name": "The Cropped Denim Jacket",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Jackets",
+  "price": 4299,
+  "color": "Light Blue",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Casual",
+   "Streetwear"
+  ],
+  "occasions": [
+   "Weekend",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1551331699-78bc753a2831?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDIxfHx8ZW58MHx8fHx8",
+  "description": "A cropped denim layer that finishes casual outfits with ease.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 49,
+  "name": "Pleated Palazzo Pants",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Trousers",
+  "price": 3799,
+  "color": "Ivory",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1600704514770-f2c4d5a4220e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFBsZWF0ZWQlMjBQYWxhenpvJTIwUGFudHN8ZW58MHx8MHx8fDA%3D",
+  "description": "Wide pleated trousers with a graceful drape.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 50,
+  "name": "The Tailored Waistcoat",
+  "department": "Women",
+  "category": "Clothing",
+  "subcategory": "Waistcoats",
+  "price": 3999,
+  "color": "Charcoal",
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "styles": [
+   "Office Wear",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1595796773546-394eddc770d7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fFRoZSUyMFRhaWxvcmVkJTIwV2Fpc3Rjb2F0JTIwZm9yJTIwd29tZW58ZW58MHx8MHx8fDA%3D",
+  "description": "A sharp, structured layer for modern workwear.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 51,
+  "name": "The Mini Crossbody Bag",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Crossbody Bags",
+  "price": 2999,
+  "color": "Black",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Casual",
+   "Minimal",
+   "Classy"
+  ],
+  "occasions": [
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1701252003555-6a6cd8062367?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fFRoZSUyME1pbmklMjBDcm9zc2JvZHklMjBCYWd8ZW58MHx8MHx8fDA%3D",
+  "description": "A compact crossbody that carries just the essentials.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 52,
+  "name": "The Top-Handle Satchel",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Satchels",
+  "price": 5799,
+  "color": "Tan",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1628149453636-23e882b3c1fc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fFRoZSUyMFRvcC1IYW5kbGUlMjBTYXRjaGVsfGVufDB8fDB8fHww",
+  "description": "A structured satchel with a polished top handle.",
+  "featured": true,
+  "inStock": true
+ },
+ {
+  "id": 53,
+  "name": "The Pearl Evening Clutch",
+  "department": "Women",
+  "category": "Handbags",
+  "subcategory": "Clutches",
+  "price": 3499,
+  "color": "Pearl",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Evening",
+   "Party Wear",
+   "Classy"
+  ],
+  "occasions": [
+   "Party",
+   "Wedding"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1698505302098-7568606af264?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fFRoZSUyMFBlYXJsJTIwRXZlbmluZyUyMENsdXRjaHxlbnwwfHwwfHx8MA%3D%3D",
+  "description": "A delicate clutch designed to finish an occasion look.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 54,
+  "name": "Block Heel Sandals",
+  "department": "Women",
+  "category": "Footwear",
+  "subcategory": "Heels",
+  "price": 3299,
+  "color": "Nude",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "styles": [
+   "Classy",
+   "Evening",
+   "Office Wear"
+  ],
+  "occasions": [
+   "Work",
+   "Dinner"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1673977133155-3b738590d58e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDh8fHxlbnwwfHx8fHw%3D",
+  "description": "Comfortable block heels you can wear from desk to dinner.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 55,
+  "name": "The Leather Ballet Flats",
+  "department": "Women",
+  "category": "Footwear",
+  "subcategory": "Flats",
+  "price": 2799,
+  "color": "Black",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40"
+  ],
+  "styles": [
+   "Classy",
+   "Minimal",
+   "Office Wear"
+  ],
+  "occasions": [
+   "Work",
+   "Everyday"
+  ],
+  "image": "https://images.unsplash.com/photo-1678784973719-cf4e71791892?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fFRoZSUyMExlYXRoZXIlMjBCYWxsZXQlMjBGbGF0cyUyMHdvbWVufGVufDB8fDB8fHww",
+  "description": "Soft leather flats for all-day comfort.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 56,
+  "name": "The Chelsea Ankle Boots",
+  "department": "Women",
+  "category": "Footwear",
+  "subcategory": "Boots",
+  "price": 6499,
+  "color": "Brown",
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "styles": [
+   "Casual",
+   "Classy",
+   "Streetwear"
+  ],
+  "occasions": [
+   "Everyday",
+   "Travel",
+   "Weekend"
+  ],
+  "image": "https://images.unsplash.com/photo-1643226354613-260043e30011?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8VGhlJTIwQ2hlbHNlYSUyMEFua2xlJTIwQm9vdHMlMjBmb3IlMjB3b21lbnxlbnwwfHwwfHx8MA%3D%3D",
+  "description": "Sleek ankle boots that anchor both casual and tailored looks.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 57,
+  "name": "The Pendant Chain Necklace",
+  "department": "Women",
+  "category": "Jewellery",
+  "subcategory": "Necklaces",
+  "price": 1999,
+  "color": "Gold",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Minimal",
+   "Classy",
+   "Casual"
+  ],
+  "occasions": [
+   "Everyday",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1705326452390-3ecf6070595f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFRoZSUyMFBlbmRhbnQlMjBDaGFpbiUyME5lY2tsYWNlfGVufDB8fDB8fHww",
+  "description": "A fine chain with a simple pendant for everyday wear.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 58,
+  "name": "The Stacking Bangle Set",
+  "department": "Women",
+  "category": "Jewellery",
+  "subcategory": "Bracelets",
+  "price": 2399,
+  "color": "Gold",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Party Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Party",
+   "Dinner"
+  ],
+  "image": "https://images.unsplash.com/photo-1740567177735-b3a751eb3891?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fFRoZSUyMFN0YWNraW5nJTIwQmFuZ2xlJTIwU2V0fGVufDB8fDB8fHww",
+  "description": "A set of slim bangles designed to be stacked or worn alone.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 59,
+  "name": "The Crystal Stud Earrings",
+  "department": "Women",
+  "category": "Jewellery",
+  "subcategory": "Earrings",
+  "price": 1499,
+  "color": "Silver",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Minimal",
+   "Classy",
+   "Evening"
+  ],
+  "occasions": [
+   "Everyday",
+   "Party"
+  ],
+  "image": "https://plus.unsplash.com/premium_photo-1739548336599-2465b97a1237?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8VGhlJTIwQ3J5c3RhbCUyMFN0dWQlMjBFYXJyaW5nc3xlbnwwfHwwfHx8MA%3D%3D",
+  "description": "Small sparkling studs that suit every outfit.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 60,
+  "name": "The Round Tortoise Sunglasses",
+  "department": "Women",
+  "category": "Eyewear",
+  "subcategory": "Sunglasses",
+  "price": 2599,
+  "color": "Tortoise",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Casual",
+   "Classy",
+   "Minimal"
+  ],
+  "occasions": [
+   "Everyday",
+   "Travel"
+  ],
+  "image": "https://images.unsplash.com/photo-1604762420548-f4c99d522db7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEzfHx8ZW58MHx8fHx8",
+  "description": "Round tortoiseshell frames with a vintage feel.",
+  "featured": false,
+  "inStock": true
+ },
+ {
+  "id": 61,
+  "name": "The Printed Silk Scarf",
+  "department": "Women",
+  "category": "Accessories",
+  "subcategory": "Scarves",
+  "price": 1799,
+  "color": "Burgundy",
+  "sizes": [
+   "One Size"
+  ],
+  "styles": [
+   "Classy",
+   "Office Wear",
+   "Minimal"
+  ],
+  "occasions": [
+   "Work",
+   "Travel",
+   "Everyday"
+  ],
+  "image": "https://images.unsplash.com/photo-1573231971438-ed0790ba3cbb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8VGhlJTIwUHJpbnRlZCUyMFNpbGslMjBTY2FyZnxlbnwwfHwwfHx8MA%3D%3D",
+  "description": "A silky scarf to tie on a bag, in the hair, or around the neck.",
+  "featured": false,
+  "inStock": true
+ }
+]
